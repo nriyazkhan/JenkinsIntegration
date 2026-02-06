@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e12]:
+  - generic [ref=e14]:
+    - generic [ref=e15]:
+      - img [ref=e17]:
+        - generic:
+          - generic:
+            - img
+      - generic [ref=e23]: See everyday moments from your close friends.
+    - generic [ref=e33]:
+      - generic [ref=e40]: Log into Instagram
+      - generic [ref=e45]:
+        - generic [ref=e49]:
+          - textbox "Mobile number, username or email" [ref=e50]: riyaz
+          - generic: Mobile number, username or email
+        - generic [ref=e54]:
+          - textbox "Password" [active] [ref=e55]: riyazkhan123
+          - generic: Password
+          - button "Show password" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+        - button "Log in" [ref=e64] [cursor=pointer]:
+          - generic [ref=e67]: Log in
+        - link "Forgot password?" [ref=e70] [cursor=pointer]:
+          - /url: /accounts/password/reset/
+          - generic [ref=e73]: Forgot password?
+        - button "Log in with Facebook" [ref=e76] [cursor=pointer]:
+          - generic [ref=e77]:
+            - img [ref=e79]
+            - generic [ref=e82]: Log in with Facebook
+        - link "Create new account" [ref=e85] [cursor=pointer]:
+          - /url: /accounts/emailsignup/?next=
+          - generic [ref=e88]: Create new account
+        - img "Meta logo" [ref=e90]
+  - separator [ref=e98]
+  - contentinfo [ref=e100]:
+    - generic [ref=e101]:
+      - generic [ref=e103]:
+        - link "Meta" [ref=e105] [cursor=pointer]:
+          - /url: https://about.meta.com/
+          - generic [ref=e106]: Meta
+        - link "About" [ref=e108] [cursor=pointer]:
+          - /url: https://about.instagram.com/
+          - generic [ref=e109]: About
+        - link "Blog" [ref=e111] [cursor=pointer]:
+          - /url: https://about.instagram.com/blog/
+          - generic [ref=e112]: Blog
+        - link "Jobs" [ref=e114] [cursor=pointer]:
+          - /url: https://about.instagram.com/about-us/careers
+          - generic [ref=e115]: Jobs
+        - link "Help" [ref=e117] [cursor=pointer]:
+          - /url: https://help.instagram.com/
+          - generic [ref=e118]: Help
+        - link "API" [ref=e120] [cursor=pointer]:
+          - /url: https://developers.facebook.com/docs/instagram
+          - generic [ref=e121]: API
+        - link "Privacy" [ref=e123] [cursor=pointer]:
+          - /url: /legal/privacy/
+          - generic [ref=e124]: Privacy
+        - link "Terms" [ref=e126] [cursor=pointer]:
+          - /url: /legal/terms/
+          - generic [ref=e127]: Terms
+        - link "Locations" [ref=e129] [cursor=pointer]:
+          - /url: /explore/locations/
+          - generic [ref=e130]: Locations
+        - link "Instagram Lite" [ref=e132] [cursor=pointer]:
+          - /url: /web/lite/
+          - generic [ref=e133]: Instagram Lite
+        - link "Meta AI" [ref=e135] [cursor=pointer]:
+          - /url: https://www.meta.ai/?utm_source=foa_web_footer
+          - generic [ref=e136]: Meta AI
+        - link "Threads" [ref=e138] [cursor=pointer]:
+          - /url: https://www.threads.com/
+          - generic [ref=e139]: Threads
+        - link "Contact Uploading & Non-Users" [ref=e141] [cursor=pointer]:
+          - /url: https://www.facebook.com/help/instagram/261704639352628
+          - generic [ref=e142]: Contact Uploading & Non-Users
+        - link "Meta Verified" [ref=e144] [cursor=pointer]:
+          - /url: /accounts/meta_verified/?entrypoint=web_footer
+          - generic [ref=e145]: Meta Verified
+      - generic [ref=e146]:
+        - generic [ref=e147] [cursor=pointer]:
+          - generic [ref=e148]:
+            - generic [ref=e149]: English
+            - img "Down chevron icon" [ref=e152]
+          - combobox "Switch Display Language" [ref=e154]:
+            - option "Afrikaans"
+            - option "العربية"
+            - option "Čeština"
+            - option "Dansk"
+            - option "Deutsch"
+            - option "Ελληνικά"
+            - option "English" [selected]
+            - option "English (UK)"
+            - option "Español (España)"
+            - option "Español"
+            - option "فارسی"
+            - option "Suomi"
+            - option "Français"
+            - option "עברית"
+            - option "Bahasa Indonesia"
+            - option "Italiano"
+            - option "日本語"
+            - option "한국어"
+            - option "Bahasa Melayu"
+            - option "Norsk"
+            - option "Nederlands"
+            - option "Polski"
+            - option "Português (Brasil)"
+            - option "Português (Portugal)"
+            - option "Русский"
+            - option "Svenska"
+            - option "ภาษาไทย"
+            - option "Filipino"
+            - option "Türkçe"
+            - option "中文(简体)"
+            - option "中文(台灣)"
+            - option "বাংলা"
+            - option "ગુજરાતી"
+            - option "हिन्दी"
+            - option "Hrvatski"
+            - option "Magyar"
+            - option "ಕನ್ನಡ"
+            - option "മലയാളം"
+            - option "मराठी"
+            - option "नेपाली"
+            - option "ਪੰਜਾਬੀ"
+            - option "සිංහල"
+            - option "Slovenčina"
+            - option "தமிழ்"
+            - option "తెలుగు"
+            - option "اردو"
+            - option "Tiếng Việt"
+            - option "中文(香港)"
+            - option "Български"
+            - option "Français (Canada)"
+            - option "Română"
+            - option "Српски"
+            - option "Українська"
+        - generic [ref=e156]: © 2026 Instagram from Meta
+```

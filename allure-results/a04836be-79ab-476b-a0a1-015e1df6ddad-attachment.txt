@@ -1,0 +1,5 @@
+Simple Alerts :  I am an alert box!
+Confirm ALerts :  Press a Button !
+Prompt Alerts :  Please enter your name
+Default Message :  Automation Testing user
+Prompt Message :  Hello Riyaz How are you today
